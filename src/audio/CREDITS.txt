@@ -1,0 +1,6 @@
+Piano: Salamander Grand Piano by Alexander Holm (CC BY 3.0), via tonejs.github.io.
+Coach voice: generated offline with Kokoro-82M (Apache 2.0), voice af_heart.
+
+Hand model: "Rigged hand" by Elena FF (elenaferfor), https://sketchfab.com/3d-models/rigged-hand-eae97cc2a742413cb5338ab942b12c1e
+  Licensed CC BY-SA 4.0. Changed: new 17-joint skeleton, about half the polygons, smaller texture (src/hand/clean_hand.py). The changed model keeps the same licence.
+3D engine: three.js, MIT licence.

@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.mid binary
+*.glb binary
+*.npz binary
+*.ico binary

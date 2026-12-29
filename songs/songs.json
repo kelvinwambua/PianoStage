@@ -1,0 +1,9 @@
+{
+  "songs": [
+    { "title": "Ode to Joy", "artist": "Ludwig van Beethoven", "file": "songs/Ode to Joy.mid", "right": [0], "left": [1], "key": "C major" },
+    { "title": "Twinkle Twinkle Little Star", "artist": "Traditional", "file": "songs/Twinkle Twinkle Little Star.mid", "right": [0], "left": [1], "key": "C major" },
+    { "title": "When the Saints Go Marching In", "artist": "Traditional", "file": "songs/When the Saints Go Marching In.mid", "right": [0], "left": [1], "key": "C major" },
+    { "title": "Prelude in C (opening)", "artist": "J. S. Bach", "file": "songs/Prelude in C (opening).mid", "right": [0], "left": [1], "key": "C major" },
+    { "title": "Für Elise (opening)", "artist": "Ludwig van Beethoven", "file": "songs/Fur Elise (opening).mid", "right": [0], "left": [1], "key": "A minor" }
+  ]
+}

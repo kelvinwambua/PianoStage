@@ -1,0 +1,59 @@
+{
+  "name": "piano-stage",
+  "productName": "Piano Stage",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Learn songs on a MIDI piano",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "songs": "npm --prefix .. run build:mine",
+    "pack": "electron-packager . \"Piano Stage\" --platform=win32 --arch=x64 --out=../dist --overwrite --asar --icon=icon.ico --prune=true",
+    "dist": "electron-builder --win --publish never"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "license": "MIT",
+  "author": "Kelvin Wambua",
+  "homepage": "https://github.com/kelvinwambua/PianoStage",
+  "build": {
+    "appId": "io.github.kelvinwambua.pianostage",
+    "electronLanguages": [
+      "en-US"
+    ],
+    "directories": {
+      "output": "../dist/release"
+    },
+    "files": [
+      "main.js",
+      "index.html",
+      "icon.ico"
+    ],
+    "extraFiles": [
+      {
+        "from": "../LICENSE",
+        "to": "LICENSE-Piano-Stage.txt"
+      },
+      {
+        "from": "../THIRD_PARTY.md",
+        "to": "THIRD_PARTY.md"
+      }
+    ],
+    "win": {
+      "icon": "icon.ico",
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "artifactName": "Piano-Stage-Setup-${version}.${ext}"
+    },
+    "portable": {
+      "artifactName": "Piano-Stage-Portable-${version}.${ext}"
+    }
+  }
+}

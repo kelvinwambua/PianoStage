@@ -1,0 +1,13 @@
+node_modules/
+dist/
+# built pages (they contain whichever songs you built with)
+/index.html
+/app/index.html
+src/engine.tmp.mjs
+# personal songs, never published
+/midi/
+/songs.mine.json
+# old local drafts
+src/*-backup.html
+src/template.html
+src/make-template.mjs

@@ -1,0 +1,20 @@
+{
+  "name": "piano-stage",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Learn songs on a real MIDI piano, one small piece at a time",
+  "license": "MIT",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "build:mine": "node src/build.mjs --mine",
+    "compose": "node songs/compose.mjs",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@tonejs/midi": "^2.0.28",
+    "rolldown": "^1.6.0",
+    "three": "^0.188.0",
+    "vitest": "^5.1.2"
+  }
+}
